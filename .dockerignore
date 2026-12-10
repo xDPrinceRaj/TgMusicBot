@@ -1,0 +1,7 @@
+**
+!go.*
+!*.go
+!assets/**
+!internal/**
+!ntgcalls/**
+!glibc_compatibility.h

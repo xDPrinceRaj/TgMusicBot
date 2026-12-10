@@ -1,0 +1,12 @@
+services:
+  tgmusic:
+    build: .
+    env_file: .env
+    init: true
+    restart: unless-stopped
+    stop_grace_period: 30s
+    volumes:
+      - downloads:/home/app/downloads
+
+volumes:
+  downloads:
